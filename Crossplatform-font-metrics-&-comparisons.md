@@ -41,7 +41,7 @@ OSX users must start Pd from the terminal: cd to your pd/bin (wherever it is) & 
 with the corresponding quotes.
 
 
-All users should try  -font-weight normal  at Pd`s startup flags prefs.
+All users should try  `-font-weight normal`  at Pd`s startup flags prefs.
 
 
 
