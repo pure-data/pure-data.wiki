@@ -6,19 +6,15 @@ Find “pd-gui.tcl” and
 
 @ line 127 you will find:
 
-`set font_metrics {`
+    set font_metrics {
+        6 10
+        7 13
+        9 16
+        10 21
+        15 25
+        25 45
 
-    `6 10`
 
-    `7 13`
-
-    `9 16`
-
-    `10 21`
-
-    `15 25`
-
-    `25 45`
 
 
 
