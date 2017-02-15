@@ -70,3 +70,14 @@ How to tell the fonts apart:
 **DejaVu Sans Mono bold vs. Monaco normal in different Tk versions**
 
 [![DVSM vs Monaco](https://c1.staticflickr.com/3/2499/32010933514_4cc14cd9bd_o.png)](https://www.flickr.com/photos/danomatika/32010933514/in/photostream/)
+
+t-metrics.pd with Pd 0.47-1 on Ubuntu 16.04.02 LTS
+-----------------------------------------------
+
+with "-font-weight normal":
+
+![Font-weight normal](https://romanhaefeli.net/ramsch/t-metrics_Ubuntu_16.04.02_pd-0.47-1.png)
+
+usual (bold) font:
+
+![Font-weight bold](https://romanhaefeli.net/ramsch/t-metrics_Ubuntu_16.04.02_pd-0.47-1_bold.png)
