@@ -41,7 +41,7 @@ Extract and double-click to install, we are using only 2 of them: “DejaVuSansM
 
 macOS users must start Pd from the terminal (change the path if you have a different Pd version or have installed it to a different location):
 
-    /Applications/Pd-0.47-1.app/Contents/Resources/bin/pd -font-face "DejaVu Sans Mono -font-weight normal"
+    /Applications/Pd-0.47-1.app/Contents/Resources/bin/pd -font-face "DejaVu Sans Mono" -font-weight normal
 
 with the corresponding quotes.
 
