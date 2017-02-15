@@ -38,8 +38,6 @@ The app builder problem is fixed in the osx-app-fix branch if someone wants to m
 osx-retina-support branch
 -------------------------
 
-See the PR for details: https://github.com/pure-data/pure-data/pull/6
-
 For those that want to experiment with building Pd for a newer Tk 8.6 Wish.app on macOS, you can install test builds from <http://docs.danomatika.com/pdbuilds/>
 Otherwise, you can build from the branch directly (in this case for 32 bit):
 
@@ -62,11 +60,13 @@ Both scripts have extensive help which you can check via:
     mac/tcltk-wish.sh --help
     mac/osx-app.sh --help
 
+See the PR for details: https://github.com/pure-data/pure-data/pull/6
+
 dejavu branch
 -------------
-
-See the PR for details: #https://github.com/pure-data/pure-data/pull/42
 
 I put the prelim font work in a branch called “dejavu” from the master branch. It currently only has changes on Mac and bundles the font inside the .app when you build the Pd .app.
 
 There are a couple test builds with DejaVu Sans Mono bundled at <http://docs.danomatika.com/pdbuilds/>
+
+See the PR for details: https://github.com/pure-data/pure-data/pull/42
