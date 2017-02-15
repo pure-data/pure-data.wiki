@@ -28,7 +28,7 @@ Building on Windows currently doesn't work due to `pd.dll` not being build corre
 
 ### Details
 
-Extended details can be found in (now closed) PR: #16
+Extended details can be found in (now closed) PR: https://github.com/pure-data/pure-data/pull/16
 
 osx-app-fix branch
 ------------------
@@ -38,7 +38,7 @@ The app builder problem is fixed in the osx-app-fix branch if someone wants to m
 osx-retina-support branch
 -------------------------
 
-See the PR for details: #6
+See the PR for details: https://github.com/pure-data/pure-data/pull/6
 
 For those that want to experiment with building Pd for a newer Tk 8.6 Wish.app on macOS, you can install test builds from <http://docs.danomatika.com/pdbuilds/>
 Otherwise, you can build from the branch directly (in this case for 32 bit):
@@ -65,7 +65,7 @@ Both scripts have extensive help which you can check via:
 dejavu branch
 -------------
 
-See the PR for details: #42
+See the PR for details: #https://github.com/pure-data/pure-data/pull/42
 
 I put the prelim font work in a branch called “dejavu” from the master branch. It currently only has changes on Mac and bundles the font inside the .app when you build the Pd .app.
 
