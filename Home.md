@@ -14,4 +14,4 @@ Welcome to the Pure Data wiki!
 # Local Wiki Pages
 
 - [[Building Pd & the various WIP branches]]
-- [[Corss-platform font metrics & comparisons]]
+- [[Crossplatform font metrics & comparisons]]
