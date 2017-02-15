@@ -24,7 +24,7 @@ change them to:
         14 29
         22 44
 
-No need to backup, if you want to go back use the above,
+No need to backup, if you want to go back use the above.
 
 OSX & Windows users most likely need to install DejaVu Font, is here:
 
