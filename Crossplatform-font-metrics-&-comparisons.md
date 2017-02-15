@@ -1,4 +1,4 @@
-
+``
 This page is for use with the _DejaVu Sans Mono as crossplatform font_ PR: <https://github.com/pure-data/pure-data/pull/42>
 
 
@@ -6,24 +6,24 @@ Find “pd-gui.tcl” and
 
 @ line 127 you will find:
 
-set font_metrics {
-    6 10
-    7 13
-    9 16
-    10 21
-    15 25
-    25 45
+`set font_metrics {`
+    `6 10`
+    `7 13`
+    `9 16`
+    `10 21`
+    `15 25`
+    `25 45`
 
 
 change them to:
 
-set font_metrics {
-    5 11
-    6 13
-    7 16
-    10 19
-    14 29
-    22 44
+`set font_metrics {`
+    `5 11`
+    `6 13`
+    `7 16`
+    `10 19`
+    `14 29`
+    `22 44`
 
 
 No need to backup, if you want to go back use the above,
