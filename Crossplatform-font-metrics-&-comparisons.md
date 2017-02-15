@@ -1,4 +1,4 @@
-This page is for use with the _DejaVu Sans Mono as crossplatform font_ PR: <https://github.com/pure-data/pure-data/pull/42>
+This page is for use with the [DejaVu Sans Mono as crossplatform font PR](https://github.com/pure-data/pure-data/pull/42)
 
 Testing Pd-extended font metrics w/ DejaVu Sans Mono
 ----------------------------------------------------
@@ -51,4 +51,7 @@ Windows users should try  `-font-weight normal`  at Pd's startup flags prefs.
 
 ![](http://lucarda.com.ar/x/t-metrics-screen-03.jpg)
 
+macOS DejaVu Sans Mono vs. Monaco (default)
+-------------------------------------------
 
+[DVSM vs Monaco](https://c1.staticflickr.com/3/2382/32854359825_80b7872aa7_o.gif)
