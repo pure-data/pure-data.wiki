@@ -54,6 +54,11 @@ Windows users should try  `-font-weight normal`  at Pd's startup flags prefs.
 macOS Comparisons
 -----------------
 
+How to tell the fonts apart:
+
+* DejaVu Sans Mono `0` has a dot in the center
+* Monaco `0` has a slash
+
 **DejaVu Sans Mono bold (Win/Lin default) vs. Monaco normal (macOS default)**
 
 [![DVSM bold vs Monaco normal gif](https://c1.staticflickr.com/3/2382/32854359825_80b7872aa7_o.gif)](https://www.flickr.com/photos/danomatika/32854359825/in/photostream/)
