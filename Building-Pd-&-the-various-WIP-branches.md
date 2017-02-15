@@ -26,13 +26,19 @@ To build a mac app, you would normally be able to run “make app” but, as I m
 
 Building on Windows currently doesn't work due to `pd.dll` not being build correctly.
 
+### Details
+
+Extended details can be found in (now closed) PR: #16
+
 osx-app-fix branch
-------------------------
+------------------
 
 The app builder problem is fixed in the osx-app-fix branch if someone wants to merge that.
 
 osx-retina-support branch
-----------------------------------
+-------------------------
+
+See the PR for details: #6
 
 For those that want to experiment with building Pd for a newer Tk 8.6 Wish.app on macOS, you can install test builds from <http://docs.danomatika.com/pdbuilds/>
 Otherwise, you can build from the branch directly (in this case for 32 bit):
@@ -57,7 +63,9 @@ Both scripts have extensive help which you can check via:
     mac/osx-app.sh --help
 
 dejavu branch
-------------------
+-------------
+
+See the PR for details: #42
 
 I put the prelim font work in a branch called “dejavu” from the master branch. It currently only has changes on Mac and bundles the font inside the .app when you build the Pd .app.
 
