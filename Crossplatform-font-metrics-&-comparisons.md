@@ -14,20 +14,15 @@ Find “pd-gui.tcl” and
         15 25
         25 45
 
-
-
-
-
 change them to:
 
-`set font_metrics {`
-    `5 11`
-    `6 13`
-    `7 16`
-    `10 19`
-    `14 29`
-    `22 44`
-
+    set font_metrics {
+        5 11
+        6 13
+        7 16
+        10 19
+        14 29
+        22 44
 
 No need to backup, if you want to go back use the above,
 
