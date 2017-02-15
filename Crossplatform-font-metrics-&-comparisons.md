@@ -60,4 +60,4 @@ macOS Comparisons
 
 **DejaVu Sans Mono bold vs. Monaco normal in different Tk versions**
 
-~[DVSM vs Monaco](https://c1.staticflickr.com/3/2499/32010933514_4cc14cd9bd_o.png)
+![DVSM vs Monaco](https://c1.staticflickr.com/3/2499/32010933514_4cc14cd9bd_o.png)
