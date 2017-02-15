@@ -10,3 +10,7 @@ Welcome to the Pure Data wiki!
 # Official Bug Tracker
 
 - [bugs.puredata.info](http://bugs.puredata.info)
+
+# Local Wiki Pages
+
+- [[Building Pd & the various WIP branches]]
