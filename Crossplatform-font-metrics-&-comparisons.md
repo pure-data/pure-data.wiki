@@ -36,10 +36,12 @@ Extract the Pkg and double-click to install, we are using only 2 of them: “Dej
 
 OSX users must start Pd from the terminal: cd to your pd/bin (wherever it is) & type:
 
-./pd -font-face "DejaVu Sans Mono" -font-weight normal
+./pd -font-face "DejaVu Sans Mono"
 
 with the corresponding quotes.
 
+
+All users should try  -font-weight normal  at Pd`s startup flags prefs.
 
 
 
