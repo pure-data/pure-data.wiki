@@ -44,7 +44,7 @@ with the corresponding quotes.
 All users should try  `-font-weight normal`  at Pd`s startup flags prefs.
 
 
-
+![](http://lucarda.com.ar/x/t-metrics-screen-03.jpg)
 
 
 
