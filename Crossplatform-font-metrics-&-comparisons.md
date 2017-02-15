@@ -56,8 +56,8 @@ macOS Comparisons
 
 **DejaVu Sans Mono bold vs. Monaco normal (default)**
 
-![DVSM vs Monaco gif](https://c1.staticflickr.com/3/2382/32854359825_80b7872aa7_o.gif)
+[![DVSM vs Monaco gif](https://c1.staticflickr.com/3/2382/32854359825_80b7872aa7_o.gif)](https://www.flickr.com/photos/danomatika/32854359825/in/photostream/)
 
 **DejaVu Sans Mono bold vs. Monaco normal in different Tk versions**
 
-![DVSM vs Monaco](https://c1.staticflickr.com/3/2499/32010933514_4cc14cd9bd_o.png)
+[![DVSM vs Monaco](https://c1.staticflickr.com/3/2499/32010933514_4cc14cd9bd_o.png)](https://www.flickr.com/photos/danomatika/32010933514/in/photostream/)
