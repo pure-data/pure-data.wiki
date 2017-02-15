@@ -1,7 +1,7 @@
 This page is for use with the _DejaVu Sans Mono as crossplatform font_ PR: <https://github.com/pure-data/pure-data/pull/42>
 
-Testing Pd-extended font metrics in Pd vanilla w/ DejaVu Sans Mono
-------------------------------------------------------------------
+Testing Pd-extended font metrics w/ DejaVu Sans Mono
+----------------------------------------------------
 
 ### Updating Metrics
 
@@ -11,7 +11,7 @@ Find "pd-gui.tcl":
 * Windows: in the `tcl` directory
 * Linux: usually in the `/usr/local/lib/pd/tcl` directory or in the `tcl` directory if run locally
 
-@ pd-gui.tcl line 127 you will find:
+@ pd-gui.tcl line 127 you will find the Pd vanilla font metrics:
 
     set font_metrics {
         6 10
@@ -21,7 +21,7 @@ Find "pd-gui.tcl":
         15 25
         25 45
 
-change them to:
+change them to the Pd-extended metrics:
 
     set font_metrics {
         5 11
@@ -41,11 +41,11 @@ Extract and double-click to install, we are using only 2 of them: “DejaVuSansM
 
 macOS users must start Pd from the terminal (change the path if you have a different Pd version or have installed it to a different location):
 
-    /Applications/Pd-0.47-1.app/Contents/Resources/bin/pd -font-face "DejaVu Sans Mono"
+    /Applications/Pd-0.47-1.app/Contents/Resources/bin/pd -font-face "DejaVu Sans Mono -font-weight normal"
 
 with the corresponding quotes.
 
-All users should try  `-font-weight normal`  at Pd's startup flags prefs.
+Windows users should try  `-font-weight normal`  at Pd's startup flags prefs.
 
 ### Comparison Pictures
 
