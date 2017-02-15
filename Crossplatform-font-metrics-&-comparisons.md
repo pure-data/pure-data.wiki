@@ -47,6 +47,10 @@ with the corresponding quotes.
 
 Windows users should try  `-font-weight normal`  at Pd's startup flags prefs.
 
+You can use the t-metrics patch if you want:
+
+[t-metrics-zip](http://puredata.info/Members/lucarda/software/pd-test-metrics.zip/at_download/file)
+
 ### Comparison Pictures
 
 ![](http://lucarda.com.ar/x/t-metrics-screen-03.jpg)
