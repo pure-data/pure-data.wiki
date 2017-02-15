@@ -53,7 +53,11 @@ You can use the t-metrics patch if you want:
 
 ### Comparison Pictures
 
-![](http://lucarda.com.ar/x/t-metrics-screen-03.jpg)
+![1](http://lucarda.com.ar/x/t1.jpg)
+
+![1](http://lucarda.com.ar/x/t2.jpg)
+
+![1](http://lucarda.com.ar/x/t3.jpg)
 
 macOS Comparisons
 -----------------
