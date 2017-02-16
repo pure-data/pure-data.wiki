@@ -59,7 +59,7 @@ You can use the t-metrics patch if you want:
 
 ![1](http://lucarda.com.ar/x/t3.jpg)
 
-t-metrics.pd with Pd 0.47-1 on Ubuntu 16.04.02 LTS
+t-metrics.pd with Pd 0.47-1 on Ubuntu 16.04.02 LTS (modified pd-gui.tcl)
 -----------------------------------------------
 
 with "-font-weight normal":
@@ -69,6 +69,13 @@ with "-font-weight normal":
 usual (bold) font:
 
 ![Font-weight bold](https://romanhaefeli.net/ramsch/t-metrics_Ubuntu_16.04.02_pd-0.47-1_bold.png)
+
+t-metrics.pd with Pd 0.47-1 on Windows 10 (modified pd-gui.tcl, DejaVu installed)
+-----------------------------------------------
+with "-font-weight normal":
+![Windows10 normal](https://romanhaefeli.net/ramsch/t-metrics_Windows10_pd-0.47-1.png)
+usual (bold) font:
+![Windows 10 normal](https://romanhaefeli.net/ramsch/t-metrics_Windows10_pd-0.47-1_bold.png)
 
 macOS Comparisons
 -----------------
