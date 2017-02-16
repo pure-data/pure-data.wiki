@@ -73,8 +73,11 @@ usual (bold) font:
 t-metrics.pd with Pd 0.47-1 on Windows 10 (modified pd-gui.tcl, DejaVu installed)
 -----------------------------------------------
 with "-font-weight normal":
+
 ![Windows10 normal](https://romanhaefeli.net/ramsch/t-metrics_Windows10_pd-0.47-1.png)
+
 usual (bold) font:
+
 ![Windows 10 normal](https://romanhaefeli.net/ramsch/t-metrics_Windows10_pd-0.47-1_bold.png)
 
 macOS Comparisons
