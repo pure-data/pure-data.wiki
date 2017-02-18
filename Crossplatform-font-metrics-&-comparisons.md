@@ -100,4 +100,7 @@ How to tell the fonts apart:
 
 [![DVSM vs Monaco](https://c1.staticflickr.com/3/2499/32010933514_4cc14cd9bd_o.png)](https://www.flickr.com/photos/danomatika/32010933514/in/photostream/)
 
+**Font metrics using DejaVu Sans Mono: Pd vanilla (smaller) vs. Pd-extended (smaller)**
+
+[![Font metrics vanilla vs extended](https://c2.staticflickr.com/4/3691/32821946322_7c1950d6c6_o.gif)](https://www.flickr.com/photos/danomatika/32821946322/in/datetaken-public/) 
 
