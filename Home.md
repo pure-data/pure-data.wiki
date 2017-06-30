@@ -13,5 +13,6 @@ Welcome to the Pure Data wiki!
 
 # Local Wiki Pages
 
+- [[Pull Requests]]
 - [[Building Pd & the various WIP branches]]
 - [[Crossplatform font metrics & comparisons]]
