@@ -1,3 +1,5 @@
+**Note: This is historical information and will be removed as most of these updates have now been merged with the master branch for Pd 0.48**
+
 Here is a mix of information on building Pd using the autotools project as well as info on building using work in some of the currently active branches on Github.
 
 I plan to update the install.txt with up to date info on how to build Pd at some point.
