@@ -3,7 +3,7 @@ Here is a mix of information on building using work in some of the currently act
 Comprehensive build instructions can be found in:
 
 * [INSTALL.txt](INSTALL.txt): building Pd overview
-* [mac/README.txt](mac/README.txt): info on building a custom macOS Pd.app, possibly using newer versions of Tcl/Tk
+* [mac/README.txt](mac/README.txt): building a custom macOS Pd.app, possibly using newer versions of Tcl/Tk
 
 dejavu branch
 -------------
