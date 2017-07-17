@@ -2,8 +2,8 @@ Here is a mix of information on building using work in some of the currently act
 
 Comprehensive build instructions can be found in:
 
-* [INSTALL.txt](INSTALL.txt): overview on building Pd
-* [mac/README.txt](mac/README.txt): building a custom macOS Pd.app
+* [INSTALL.txt](https://github.com/pure-data/pure-data/blob/master/INSTALL.txt): overview on building Pd
+* [mac/README.txt](https://github.com/pure-data/pure-data/blob/master/mac/README.txt): building a custom macOS Pd.app
 
 dejavu branch
 -------------
