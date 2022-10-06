@@ -38,3 +38,18 @@ git pull --all
 ```
 git checkout -b fix-tan-argument upstream/master
 ```
+
+
+## simple bug-fixes
+
+If you have want to fix a bug and the fix is simple (that is: the bug is *obviously* and undoubtedly a bug; the fix can be done in a few lines of code), it is most effective to create a PR against the `develop` branch (rather than the `master´ branch).
+As a rule, the `master` branch is controlled by our [BDFL](https://de.wikipedia.org/wiki/Benevolent_Dictator_for_Life) [Miller Puckette](https://github.com/millerpuckette): he is the only one who will merge PRs into `master`, which is not done very often (during *merging season*, which is typically before a new release, every 6-12 months!).
+
+OTOH, the `develop` branch is controlled by the "community maintainers", in order to ease the cognitive load during merging season (so the BDFL does not have to wade through zillions of small PRs, possibly having to deal with merge conflicts,...).
+As such this `develop` branch contains only **curated, small, no-brainer changes** that can be easily merged into `master` at any time.
+
+As a general rule-of-thumb we don't include changes to Pd-files in the `develop` branch, as it is just too easy to end up with unresolvable file conflicts.
+
+If your fix falls into this category, please target the `develop` branch when creating a new PR (and ideally start from the `develop` as well, so the history stays somewhat linear).
+
+If you accidentally targeted the `master` branch instead of the `develop` branch, don't worry: this can be easily fixed afterwards.
