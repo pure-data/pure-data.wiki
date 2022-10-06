@@ -14,5 +14,5 @@ Welcome to the Pure Data wiki!
 # Local Wiki Pages
 
 - [[Pull Requests]]
-- [[Building Pd & the various WIP branches]]
-- [[Crossplatform font metrics & comparisons]]
+- [Building Pd & the various WIP branches](../Building-Pd-&-the-various-WIP-branches)
+- [Crossplatform font metrics & comparisons](../Crossplatform-font-metrics-&-comparisons)
