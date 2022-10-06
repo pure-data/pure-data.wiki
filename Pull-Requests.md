@@ -50,6 +50,6 @@ As such this `develop` branch contains only **curated, small, no-brainer changes
 
 As a general rule-of-thumb we don't include changes to Pd-files in the `develop` branch, as it is just too easy to end up with unresolvable file conflicts.
 
-If your fix falls into this category, please target the `develop` branch when creating a new PR (and ideally start from the `develop` as well, so the history stays somewhat linear).
+If your fix falls into this category, please target the `develop` branch when creating a new PR (and ideally start from the `develop` as well, so the history stays somewhat linear). PRs for the `develop` branch are usually accepted much faster.
 
 If you accidentally targeted the `master` branch instead of the `develop` branch, don't worry: this can be easily fixed afterwards.
