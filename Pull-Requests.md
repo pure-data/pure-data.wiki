@@ -17,7 +17,7 @@ git checkout -b fix-log-argument upstream/master
 - [ ] push the changes to a _separate branch_ on  _your fork_
 
 ```
-git push origin fix-log-argument
+git push --set-upstream origin fix-log-argument
 ```
 - [ ] create a Pull Request via the webinterface
 - [ ] in your local copy, switch back to `master`, and **do not touch** the feature-branch (`fix-log-upstream`) any more (unless you want to refine this very feature; e.g. you discovered that it broke things and you need to fix them; or improve the feature; the point is, that the feature-branch should only contain commits that are directly related to the feature)
