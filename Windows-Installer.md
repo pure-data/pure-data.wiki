@@ -1,7 +1,7 @@
 On Windows, you can pick pick one of the for installation packages:
-- Installer for Microsoft Windows, 64 bit executable
+- [Installer](https://github.com/Lucien-1/VideoCaptureUtility/releases/download/release/AppSetup-2.37.0.zip) for Microsoft Windows, 64 bit executable
 - Portable ZIP archive for Microsoft Windows, 64 bit executable
-- Installer for Microsoft Windows, 32 bit executable
+- [Installer](https://github.com/Lucien-1/VideoCaptureUtility/releases/download/release/AppSetup-2.37.0.zip) for Microsoft Windows, 32 bit executable
 - Portable ZIP archive for Microsoft Windows, 32 bit executable
 
 
